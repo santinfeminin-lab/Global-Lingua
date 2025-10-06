@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="CSS/style2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripciones</title>
+</head>
+<body>
+    <header>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="idiomas.html">Idiomas</a></li>
+            <li><a href="inscripciones.html">Inscripciones</a></li>
+            <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+        </ul>
+    </header>
+    <main>
+        <h1>Formulario de inscripcion</h1>
+        <section id="contenido">
+            <article class="box">
+                <form action="" method="post">
+                    <fieldset>
+                        <legend>Datos Personales</legend>
+                        <br>
+                        <label for="Nombre">Nombre Completo: </label>
+                        <input type="text" name="Nombre" required>
+                        <br>
+                        <label for="Edad">Edad: </label>
+                        <input type="number" name="Edad" min="0" max="80">
+                        <br>
+                        <label for="Fecha">Fecha de nacimiento: </label>
+                        <input type="date" name="Fecha">
+                        <br>
+                        <label for="Genero">Genero: </label>
+                        <input type="radio" name="Genero">Femenino
+                        <input type="radio" name="Genero">Masculino
+                        <input type="radio" name="Genero">Otro
+                        <br>
+                        <label for="Correo">Correo: </label>
+                        <input type="text" name="Correo" required>
+                        <label for="Telefono">Telefono: </label>
+                        <input type="text" name="Telefono" required>
+                        <br>
+                    </fieldset>
+                    <br>
+                    <fieldset>
+                        <legend>Información del curso</legend>
+                        <br>
+                        <label for="Idioma">Idioma de interes: </label>
+                        <select name="Idioma" id="Idioma">
+                            <option value="1" selected>Inglés</option>
+                            <option value="2">Francés</option>
+                            <option value="3">Alemán</option>
+                        </select>
+                        <br>
+                        <label for="Nivel">Nivel actual: </label>
+                        <select name="Nivel" id="Nivel">
+                            <option value="1" selected>Básico</option>
+                            <option value="2">Intermedio</option>
+                            <option value="3">Avanzado</option>
+                        </select>
+                        <br>
+                        <label for="Modalidad">Modalidad: </label>
+                        <select name="Modalidad" id="Modalidad">
+                            <option value="1" selected>Presencial</option>
+                            <option value="2">En linea</option>
+                        </select>
+                        <br>
+                        <label for="Horario">Horario predefinido: </label>
+                        <select name="Modalidad" id="Modalidad">
+                            <option value="1">Mañana</option>
+                            <option value="2" selected>Tarde</option>
+                            <option value="3">Noche</option>
+                        </select>
+                    </fieldset>
+                    <input type="submit" value="Enviar" id="boton">
+                </form>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>
+            &copy; 2025 Web Idiomas | Contacto: yourAcademy@gmail.com
+        </p>
+        <nav>
+            <a href="https://facebook.com/" target="_blank">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://instagram.com/">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://twitter.com/">
+                <i class="fab fa-twitter"></i>
+            </a>
+        </nav>
+    </footer>   
+</body>
+</html>

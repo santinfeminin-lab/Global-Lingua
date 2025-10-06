@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 0.9px;
+    line-height: 1.5;
+}
+header{
+    background-image: url('../Imagenes/idiomas.png');
+    background-position-y: 70%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 60px;
+}
+header ul li{
+    list-style: none;
+    display: inline;
+}
+header ul li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    text-align: center;
+    margin-left: 50px;
+    font-size: 2em;
+}
+header ul li a:hover{
+    color: #FFD700;
+}
+main{
+    padding: 20px;
+}
+#intro{
+    padding: 15px;
+    font-size: 18px;
+    text-align: center;
+}
+#intro p{
+    margin-top: 30px;
+}
+#boxBig{
+    display: flex;
+    margin: 50px 0;
+}
+#boxBig #boxOferta{
+    padding: 20px;
+    background-color: #f0f0f0;
+    font-size: 18px;
+    max-width: 45%;
+    border-radius: 7px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+#boxBig #oferModa{
+    margin-left: 4%;
+}
+#boxBig #oferModa #nivel2{
+    margin-top: 30px;
+}
+#boxBig #oferModa .nivelt{
+    font-size: 18px;
+    padding:  30px 50px;
+    border-radius: 7px;
+    background-color:  rgb(216, 255, 255);
+    border-left: 4px solid #00b4d8;
+    box-shadow: 0 0 5px rgb(7, 118, 118);
+
+}
+#boxBig #oferModa .nivelt ul{
+    list-style: square;
+}
+article img{
+    margin-top: 30%;
+    margin-left: 15%;
+    width: 350px;
+    height: auto;
+}
+
+
+
+footer{
+    padding: 40px;
+    text-align: center;
+    color: azure;
+    background-color: #F6BE15;
+}
+.fab{
+    color: black;
+    font-size: 2.5em;
+    display: inline;
+    margin: 15px;
+}
+.fab:hover{
+    color: white;
+}

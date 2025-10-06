@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 0.9px;
+}
+header{
+    background-image: url('../Imagenes/idiomas.png');
+    background-position-y: 70%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 60px;
+}
+header ul li{
+    list-style: none;
+    display: inline;
+}
+header ul li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    text-align: center;
+    margin-left: 50px;
+    font-size: 2em;
+}
+header ul li a:hover{
+    color: #FFD700;
+}
+main{
+    padding: 40px;
+    height: auto;
+    justify-items: center;
+}
+main h1{
+    text-align: center;
+}
+section{
+    display: flex;
+    font-size: 18px;
+    margin-bottom: 50px
+}
+section .box form{
+    margin-top: 60px;
+    margin-left: 30px;
+}
+section .box form fieldset{
+    padding: 20px 40px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+section .box form fieldset label{
+    line-height: 40px;
+}
+section .box form fieldset legend{
+    font-weight: bold;
+}
+section .box form #boton{
+
+    margin: 30px 10%;
+    width: 80%;
+    height: 100%;
+    background-color: black;
+    padding: 20px;
+    color: white;
+}
+section .box form #boton:hover{
+    background-color: rgb(57, 57, 57);
+}
+footer{
+    padding: 40px;
+    text-align: center;
+    color: azure;
+    background-color: #F6BE15;
+}
+.fab{
+    color: black;
+    font-size: 2.5em;
+    display: inline;
+    margin: 15px;
+}
+.fab:hover{
+    color: white;
+}

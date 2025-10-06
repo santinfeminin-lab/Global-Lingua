@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-image: url('../Imagenes/idiomas.png');
+    background-position-y: 70%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 60px;
+}
+header ul li{
+    list-style: none;
+    display: inline;
+}
+header ul li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    text-align: center;
+    margin-left: 50px;
+    font-size: 2em;
+}
+header ul li a:hover{
+    color: #FFD700;
+}
+main{
+    padding: 20px;
+}
+#inicio{
+    margin: 20px;
+    text-align: center;
+}
+.boxBig{
+    margin-top: 40px;
+    display: flex;
+    border: 1px;
+    border-color: black;
+    border-radius: 10px;
+}
+.boxBig .box{
+    background-color: #f0f0f0;
+    padding: 20px;
+    width: 33.3%;
+    font-size: 18px;
+    border-radius: 7px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    letter-spacing: 0.8px;
+    line-height: 1.5;
+    margin: 20px;
+}
+.boxBig .box ol{
+    padding-left: 20px;
+}
+.boxBig article img{
+    width: 350px;
+    height: 350px;
+    margin: 30px;
+}
+footer{
+    padding: 40px;
+    text-align: center;
+    color: azure;
+    background-color: #F6BE15;
+}
+.fab{
+    color: black;
+    font-size: 2.5em;
+    display: inline;
+    margin: 15px;
+}
+.fab:hover{
+    color: white;
+}
